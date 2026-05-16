@@ -1,0 +1,568 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Merto | Store</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css.css">
+</head>
+<body>
+
+<header class="merto-header">
+  <div class="header-container">
+
+    <div class="logo">
+      <a href="#">
+        <img src="images/logo.png" alt="Merto Store Logo">
+      </a>
+    </div>
+
+    <div class="header-middle">
+
+      <div class="contact-info">
+        <i class="fas fa-phone-volume phone-icon"></i>
+        <div class="contact-text">
+          <span class="contact-label">Contact us 24/7</span>
+          <span class="contact-number">(+92) 3942 7879</span>
+        </div>
+      </div>
+
+      <div class="search-bar-container">
+        <div class="search-category">
+          <div class="category-trigger">
+            <span>All Categories</span>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <ul class="category-dropdown">
+            <li><a href="#">Streetwear</a></li>
+            <li><a href="#">Athletic Fashion</a></li>
+            <li><a href="#">Box-Fit T-Shirts</a></li>
+            <li><a href="#">Wide-Leg Sweatpants</a></li>
+          </ul>
+        </div>
+        <div class="search-divider"></div>
+        <input type="text" placeholder="Search for products...">
+        <button class="search-btn" type="submit">
+          <i class="fas fa-search"></i>
+        </button>
+      </div>
+
+    </div>
+
+    <div class="header-actions">
+
+      <div class="localization-options">
+
+        <div class="dropdown-wrap lang-dropdown">
+          <div class="dropdown-trigger">
+            <img src="https://flagcdn.com/w20/us.png" alt="US" class="flag-icon">
+            <span>English</span>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <ul class="dropdown-menu">
+            <li><a href="#"><img src="https://flagcdn.com/w20/us.png" alt="US" class="flag-icon"> English</a></li>
+            <li><a href="#"><img src="https://flagcdn.com/w20/eg.png" alt="EG" class="flag-icon"> العربية</a></li>
+          </ul>
+        </div>
+
+        <div class="dropdown-wrap currency-dropdown">
+          <div class="dropdown-trigger">
+            <span>USD</span>
+            <i class="fas fa-chevron-down"></i>
+          </div>
+          <ul class="dropdown-menu">
+            <li><a href="#">USD</a></li>
+            <li><a href="#">EGP</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <div class="actions-divider"></div>
+
+      <a href="#" class="action-icon" aria-label="Account">
+        <i class="far fa-user"></i>
+        <span style="font-size:14px; font-weight:500;">Account</span>
+      </a>
+
+      <a href="#" class="action-icon" aria-label="Wishlist">
+        <i class="fa-regular fa-heart"></i>
+        <span class="badge">0</span>
+      </a>
+
+      <a href="#" class="action-icon" aria-label="Cart">
+        <div class="cart-icon-wrapper">
+          <i class="fas fa-shopping-cart"></i>
+          <span class="badge">0</span>
+        </div>
+      </a>
+
+    </div>
+
+  </div>
+</header>
+
+<hr class="m-0" style="border-top: 1px solid #eee; opacity: 1;">
+
+
+
+
+
+<nav class="main-nav">
+  <div class="nav-wrap">
+
+    <div class="shop-cat">
+      <button class="shop-cat-btn" type="button" data-bs-toggle="offcanvas" data-bs-target="#offcanvasCategories">
+        <i class="fas fa-bars"></i>
+        <span>SHOP BY CATEGORIES</span>
+      </button>
+      <div class="nav-divider"></div>
+    </div>
+
+
+
+
+
+    <ul class="nav-links">
+      <li class="has-drop">
+        <a href="#">Homepages <i class="fas fa-chevron-down"></i></a>
+        <div class="mega-menu">
+
+  <div class="mega-card">
+    <img src="images/mega-home-1.jpg" alt="">
+    <h4>Supermarket 01</h4>
+  </div>
+
+  <div class="mega-card">
+    <img src="images/mega-home-2.jpg" alt="">
+    <h4>Supermarket 02</h4>
+  </div>
+
+  <div class="mega-card">
+    <img src="images/mega-home-3.jpg" alt="">
+    <h4>Furniture</h4>
+  </div>
+
+  <div class="mega-card">
+    <img src="images/mega-home-4.jpg" alt="">
+    <h4>Electronic</h4>
+  </div>
+
+  <div class="mega-card">
+    <img src="images/mega-home-5.jpg" alt="">
+    <h4>Autopart</h4>
+  </div>
+
+  <div class="mega-card">
+    <img src="images/mega-home-6.jpg" alt="">
+    <h4>Cosmetics</h4>
+  </div>
+
+</div>
+      </li>
+
+
+
+      
+
+      <li class="has-drop">
+        <a href="#">Categories <i class="fas fa-chevron-down"></i></a>
+        <ul class="sub-menu">
+          <li><a href="#">Fashion</a></li>
+          <li><a href="#">Sportswear</a></li>
+        </ul>
+      </li>
+
+
+      
+      <li class="has-drop">
+        <a href="#">Products <i class="fas fa-chevron-down"></i></a>
+        <ul class="sub-menu">
+          <li><a href="#">New Arrivals</a></li>
+          <li><a href="#">Best Sellers</a></li>
+        </ul>
+      </li>
+      <li class="has-drop">
+        <a href="#">Pages <i class="fas fa-chevron-down"></i></a>
+        <ul class="sub-menu">
+          <li><a href="#">About us</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </li>
+      <li><a href="#">About us</a></li>
+      <li><a href="#">Blog</a></li>
+      <li>
+        <a href="#" class="discount-link">
+          <i class="fas fa-tag"></i> Best Discount
+        </a>
+      </li>
+    </ul>
+
+    <div class="recently-wrap drop">
+      <div class="drop-btn">
+        <span>Recently viewed</span>
+        <i class="fas fa-chevron-down"></i>
+      </div>
+      <ul class="drop-menu recent-menu">
+        <li><a href="#">Product 1</a></li>
+        <li><a href="#">Product 2</a></li>
+      </ul>
+    </div>
+
+  </div>
+</nav>
+
+
+
+
+
+
+
+<div class="offcanvas offcanvas-start" tabindex="-1" id="offcanvasCategories" style="width: 350px;">
+  <div class="offcanvas-header bg-black text-white">
+    <h5 class="offcanvas-title fw-bold">SHOP BY CATEGORIES</h5>
+    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="offcanvas"></button>
+  </div>
+  <div class="offcanvas-body p-0">
+    <div class="list-group list-group-flush custom-category-list">
+      <a href="#" class="list-group-item list-group-item-action d-flex justify-content-between py-3">
+        <span><i class="fas fa-tshirt me-3"></i> Fashion</span>
+        <i class="fas fa-chevron-right small"></i>
+      </a>
+      <a href="#" class="list-group-item list-group-item-action d-flex justify-content-between py-3">
+        <span><i class="fas fa-mobile-alt me-3"></i> phone & tablet</span>
+        <i class="fas fa-chevron-right small"></i>
+      </a>
+      <a href="#" class="list-group-item list-group-item-action d-flex justify-content-between py-3">
+        <span><i class="fas fa-laptop me-3"></i> laptop & computer</span>
+        <i class="fas fa-chevron-right small"></i>
+      </a>
+      <a href="#" class="list-group-item list-group-item-action d-flex justify-content-between py-3">
+        <span><i class="fas fa-tv me-3"></i> tv , audio </span>
+        <i class="fas fa-chevron-right small"></i>
+      </a>
+      <a href="#" class="list-group-item list-group-item-action d-flex justify-content-between py-3">
+        <span><i class="fas fa-camera me-3"></i> camera & photo</span>
+        <i class="fas fa-chevron-right small"></i>
+      </a>
+      <a href="#" class="list-group-item list-group-item-action d-flex justify-content-between py-3">
+        <span><i class="fas fa-home me-3"></i> Home & decor</span>
+        <i class="fas fa-chevron-right small"></i>
+      </a>
+      <a href="#" class="list-group-item list-group-item-action d-flex justify-content-between py-3">
+        <span><i class="fas fa-spa me-3"></i> Beauty & health</span>
+        <i class="fas fa-chevron-right small"></i>
+      </a>
+      <a href="#" class="list-group-item list-group-item-action d-flex justify-content-between py-3">
+        <span><i class="fas fa-gamepad me-3"></i> Game Accessories </span>
+        <i class="fas fa-chevron-right small"></i>
+      </a>
+      <a href="#" class="list-group-item list-group-item-action d-flex justify-content-between py-3">
+        <span><i class="fas fa-car"></i> Autopart</span>
+        <i class="fas fa-chevron-right small"></i>
+      </a>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+
+<section class="contact-section">
+
+  <div class="contact-title">
+    <h1>Contact us</h1>
+    <p>34 Main Street, Los Angeles 9021</p>
+    <span>United States</span>
+  </div>
+
+  <div class="contact-boxes">
+
+    <div class="contact-box">
+      <i class="fa-solid fa-phone"></i>
+
+      <h3>Customer service</h3>
+
+      <a href="#">+92 3942 7879</a>
+
+      <p>Call us from 8am to 8pm</p>
+    </div>
+
+    <div class="contact-box">
+      <i class="fa-regular fa-message"></i>
+
+      <h3>Chat with us</h3>
+
+      <a href="#">
+        <span class="live-dot"></span>
+        Live Chat
+      </a>
+
+      <p>Daily: 8 am to 11 pm</p>
+    </div>
+
+    <div class="contact-box">
+      <i class="fa-regular fa-envelope"></i>
+
+      <h3>Write to us</h3>
+
+      <a href="#">contact@example.com</a>
+
+      <p>Email us anytime</p>
+    </div>
+
+    <div class="contact-box">
+      <i class="fa-solid fa-user-plus"></i>
+
+      <h3>Follow us</h3>
+
+      <div class="social-icons">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-tiktok"></i></a>
+        <a href="#"><i class="fab fa-youtube"></i></a>
+        <a href="#"><i class="fab fa-x-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+      </div>
+
+    </div>
+
+  </div>
+
+</section>
+
+
+
+
+
+
+<section class="question-section">
+
+  <div class="question-box">
+
+    <h2>Do you have some questions?</h2>
+
+    <form>
+
+      <div class="input-row">
+
+        <input type="text" placeholder="Name and Surname *">
+
+        <input type="email" placeholder="Email *">
+
+      </div>
+
+      <input type="text" placeholder="Subject *" class="full-input">
+
+      <textarea placeholder="Message"></textarea>
+
+      <button type="submit">GET IN TOUCH</button>
+
+    </form>
+
+  </div>
+
+</section>
+
+
+
+
+
+
+
+
+
+
+<div class="map-box">
+  <iframe
+    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d26430.393553120906!2d-118.29213658525488!3d34.02056959268555!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80c2c75ddc27da13%3A0xe22fefa0d2581b47!2sLos%20Angeles%2C%20CA%2C%20USA!5e0!3m2!1sen!2sus!4v1700000000000"
+    width="100%"
+    height="450"
+    style="border:0;"
+    allowfullscreen=""
+    loading="lazy"
+    referrerpolicy="no-referrer-when-downgrade">
+  </iframe>
+</div>
+
+
+
+
+
+
+
+
+
+<section class="stores-section">
+  <div class="stores-wrap">
+
+    <h2 class="stores-title">Stores around the world</h2>
+
+    <div class="stores-grid">
+
+      <div class="store-card">
+        <div class="store-img">
+          <img src="images/about-2.jpg" alt="Los Angeles Store">
+        </div>
+        <div class="store-info">
+          <h4>Los Angeles</h4>
+          <p>34 Main Street, Los Angeles 9021<br>United States</p>
+          <a href="tel:+021234567">+02 1234 567 88</a>
+        </div>
+      </div>
+
+      <div class="store-card">
+        <div class="store-img">
+          <img src="images/about-3.jpg" alt="New York Store">
+        </div>
+        <div class="store-info">
+          <h4>New York</h4>
+          <p>515 Broadway 10015 New York<br>United States</p>
+          <a href="tel:+491234567">+49 1234 567 88</a>
+        </div>
+      </div>
+
+      <div class="store-card">
+        <div class="store-img">
+          <img src="images/about-4.jpg" alt="California Store">
+        </div>
+        <div class="store-info">
+          <h4>California</h4>
+          <p>1000 California St 68114 Omaha<br>United States</p>
+          <a href="tel:+441234567">+44 1234 567 88</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+<footer class="footer">
+  <div class="footer-top">
+    <div class="footer-wrap">
+
+      <div class="ft-brand">
+        <div class="ft-logo">
+          <img src="images/logo.png" alt="Merto">
+        </div>
+        <div class="ft-details">
+          <p><i class="fa-regular fa-map"></i> 29 SE 2nd Ave, Miami<br>Florida 33131, United States</p>
+          <p><i class="fa-regular fa-envelope"></i> info@example.com</p>
+        </div>
+        <a href="tel:+923942787" class="ft-phone">(+92) 3942 7879</a>
+      </div>
+
+      <div class="ft-col">
+        <h6>SHOPPING</h6>
+        <ul>
+          <li><a href="#">Wishlist</a></li>
+          <li><a href="#">Shop by Brand</a></li>
+          <li><a href="#">Offers</a></li>
+          <li><a href="#">Track order</a></li>
+          <li><a href="#">Size Guide</a></li>
+        </ul>
+      </div>
+
+      <div class="ft-col">
+        <h6>INFOMATION</h6>
+        <ul>
+          <li><a href="#">Track Order</a></li>
+          <li><a href="#">Shipping & Returns</a></li>
+          <li><a href="#">About us</a></li>
+          <li><a href="#">Help</a></li>
+          <li><a href="#">Gift Cards</a></li>
+        </ul>
+      </div>
+
+      <div class="ft-col">
+        <h6>ACCOUNT</h6>
+        <ul>
+          <li><a href="#">Cart</a></li>
+          <li><a href="#">My account</a></li>
+          <li><a href="#">My orders</a></li>
+          <li><a href="#">Wishlist</a></li>
+          <li><a href="#">Affiliate Program</a></li>
+        </ul>
+      </div>
+
+      <div class="ft-newsletter">
+        <h6>Let's keep in touch</h6>
+        <div class="ft-input">
+          <input type="email" placeholder="enter your email address">
+          <button type="submit"><i class="fas fa-arrow-right"></i></button>
+        </div>
+        <div class="ft-social">
+          <a href="#"><i class="fab fa-facebook-f"></i></a>
+          <a href="#"><i class="fab fa-tiktok"></i></a>
+          <a href="#"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="#"><i class="fab fa-youtube"></i></a>
+          <a href="#"><i class="fab fa-instagram"></i></a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="footer-mid">
+    <div class="footer-wrap">
+      <div class="help-bar">
+
+        <div class="help-item">
+          <i class="fas fa-phone-volume"></i>
+          <div>
+            <span>Didn't find what you were looking for?</span>
+            <a href="#">Contact Us</a>
+          </div>
+        </div>
+
+        <div class="help-item">
+          <i class="fa-regular fa-face-smile"></i>
+          <div>
+            <span>How can we help you today?</span>
+            <a href="#">Help Center</a>
+          </div>
+        </div>
+
+        <div class="help-item">
+          <i class="fa-regular fa-circle-question"></i>
+          <div>
+            <span>We'd love to hear what you think!</span>
+            <a href="#">Give Feedback</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <div class="footer-wrap">
+      <p>Copyright © Merto. All Rights Reserved</p>
+      <div class="pay-icons">
+<i class="fa-brands fa-cc-paypal"></i><i class="fa-brands fa-apple-pay"></i>        <i class="fa-brands fa-cc-amazon-pay"></i>
+<i class="fa-brands fa-cc-visa"></i>        <i class="fa-brands fa-cc-jcb"></i>
+      </div>
+    </div>
+  </div>
+
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
